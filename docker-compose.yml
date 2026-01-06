@@ -1,0 +1,36 @@
+services:
+  db:
+    image: mariadb:latest
+    container_name: pilot-db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: 1qaz@WSX
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: pilot
+      MYSQL_PASSWORD: 1qaz@WSX
+    volumes:
+      - ./data-db:/var/lib/mysql
+    networks:
+      - wordpress-network
+
+  wordpress:
+    image: wordpress:latest
+    container_name: pilot-wordpress
+    restart: always
+    depends_on:
+      - db
+    ports:
+      - "8081:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: pilot
+      WORDPRESS_DB_PASSWORD: 1qaz@WSX
+    volumes:
+      - ./data-wordpress:/var/www/html
+    networks:
+      - wordpress-network
+
+networks:
+  wordpress-network:
+    driver: bridge
