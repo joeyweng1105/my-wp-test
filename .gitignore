@@ -1,2 +1,8 @@
+# 排除所有資料庫資料
 data-db/
-data-wordpress/
+
+# 排除 WordPress 核心檔案，但允許子主題
+data-wordpress/*
+!data-wordpress/wp-content/
+!data-wordpress/wp-content/themes/
+!data-wordpress/wp-content/themes/onepress-child/

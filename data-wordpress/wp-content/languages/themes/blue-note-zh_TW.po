@@ -1,0 +1,443 @@
+# Translation of Themes - Blue Note in Chinese (Taiwan)
+# This file is distributed under the same license as the Themes - Blue Note package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-05-07 20:20:02+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: zh_TW\n"
+"Project-Id-Version: Themes - Blue Note\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Blue Note is an elegant and fun block theme inspired by jazz and the record label \"Blue Note Records\". Its timeless typography and modern, responsive layouts are perfect for writers and bloggers."
+msgstr "Blue Note 是一款兼具雅緻及活潑風格的區塊佈景主題，設計靈感來自於爵士樂及音樂品牌 Blue Note Records。這個佈景主題具備歷久彌新的排版樣式及新式、回應式版面配置，非常適合作家及部落客。"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Blue Note"
+msgstr "Blue Note"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Large footer"
+msgstr "大型頁尾"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "頁尾"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Large Header"
+msgstr "大型頁首"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "頁首"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single, no sidebar"
+msgstr "沒有資訊欄的單篇內容"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "10"
+msgstr "10"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "9"
+msgstr "9"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "8"
+msgstr "8"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr "7"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr "6"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr "5"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr "4"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and Base"
+msgstr "黑色及基準色"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and purple"
+msgstr "黑色及紫色"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and orange"
+msgstr "黑色及橘色"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and yellow"
+msgstr "黑色及黃色"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and green"
+msgstr "黑色及綠色"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and blue"
+msgstr "黑色及藍色"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and pink"
+msgstr "黑色及粉紅色"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr "次要色彩"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "主要色彩"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "對比色彩"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "基準色彩"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Font"
+msgstr "系統字型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "超特大型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX large"
+msgstr "特大型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr "超大型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "大型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "中型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr "標準"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "小型"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra small"
+msgstr "超小型"
+
+#: patterns/sidebar-content.php
+msgctxt "Pattern title"
+msgid "Sidebar Content"
+msgstr "資訊欄內容"
+
+#: patterns/quote-with-image.php
+msgctxt "Pattern title"
+msgid "Quote with image"
+msgstr "包含圖片的引文"
+
+#: patterns/posts.php
+msgctxt "Pattern title"
+msgid "Post list"
+msgstr "文章/頁面清單"
+
+#: patterns/post-meta-nav.php
+msgctxt "Pattern title"
+msgid "Post meta & navigation"
+msgstr "文章中繼資料及導覽"
+
+#: patterns/pink-image-text.php
+msgctxt "Pattern title"
+msgid "Pink image and text"
+msgstr "粉紅色圖片及文字"
+
+#: patterns/media-text.php
+msgctxt "Pattern title"
+msgid "Image and text"
+msgstr "圖片及文字"
+
+#: patterns/image-thin-stripes.php
+msgctxt "Pattern title"
+msgid "Striped image and text"
+msgstr "條狀圖片及文字"
+
+#: patterns/image-thick-stripes.php
+msgctxt "Pattern title"
+msgid "Striped image, text and button"
+msgstr "條狀圖片、文字及按鈕"
+
+#: patterns/home.php
+msgctxt "Pattern title"
+msgid "home"
+msgstr "首頁"
+
+#: patterns/hidden-comments.php
+msgctxt "Pattern title"
+msgid "Hidden comments"
+msgstr "隱藏留言"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Hidden 404"
+msgstr "隱藏 404 錯誤"
+
+#: patterns/footer-large.php
+msgctxt "Pattern title"
+msgid "Large footer"
+msgstr "大型頁尾"
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Default Footer"
+msgstr "預設頁尾"
+
+#: patterns/call-to-action.php
+msgctxt "Pattern title"
+msgid "Blue Note Call to Action"
+msgstr "Blue Note 行動號召"
+
+#: patterns/blue-image-with-quote.php
+msgctxt "Pattern title"
+msgid "Blue Image with Quote"
+msgstr "包含文字的藍色圖片"
+
+#: patterns/black-image-with-text.php
+msgctxt "Pattern title"
+msgid "Black Image with Text"
+msgstr "包含文字的黑白圖片"
+
+#: patterns/sidebar-content.php:36
+msgid "Categories"
+msgstr "分類"
+
+#: patterns/sidebar-content.php:27
+msgid "Subscribe"
+msgstr "訂閱"
+
+#: patterns/sidebar-content.php:23
+msgid "Get new content delivered directly to your inbox. Never miss a new post!"
+msgstr "將新鮮的內容直接傳送至你的收件匣，絕不錯過任何新文章！"
+
+#: patterns/sidebar-content.php:20
+msgid "Subscribe to our newsletter"
+msgstr "訂閱我們的電子報"
+
+#: patterns/sidebar-content.php:11
+msgid "Latest Post"
+msgstr "最新文章"
+
+#: patterns/post-meta-nav.php:43
+msgid "Next"
+msgstr "下一篇"
+
+#: patterns/post-meta-nav.php:34
+msgid "Previous"
+msgstr "上一篇"
+
+#: patterns/post-meta-nav.php:20
+msgid "Tags:"
+msgstr "標籤:"
+
+#: patterns/post-meta-nav.php:16
+msgctxt "separator"
+msgid "/"
+msgstr "/"
+
+#: patterns/post-meta-nav.php:11
+msgid "Author:"
+msgstr "作者:"
+
+#: patterns/pink-image-text.php:17
+msgid "Duke Ellington at the Hurricane Club, 1943"
+msgstr "1943 年 Ellington 留影於 Hurricane Club"
+
+#: patterns/media-text.php:24
+msgid "Then, Coltrane left to lead his own band, releasing the album, Giant Steps. The album, which was entirely composed by Coltrane, was revolutionary, and within it, Coltrane used a technique for chord progressions which had never been used before, hence it being named a “Coltrane change.”"
+msgstr "之後 Coltrane 領導自己的樂團，發行了專輯《Giant Steps》。這張完全由 Coltrane 作曲的專輯具有革命性的意義，在這張專輯中，Coltrane 使用了一種從未使用過的和弦吹奏技巧，因此這種技巧命名為 「Coltrane 變奏」。"
+
+#: patterns/media-text.php:20
+msgid "However, Coltrane had yet to reach his full potential, suffering from addiction to alcohol and heroin for most of his life after serving in the Navy. Due to Coltrane’s violation of Davis’ rule barring the use of alcohol and narcotics, he was kicked out of the quintet. Determined to kick this habit, Coltrane went cold turkey, completely stopping his use of drugs, a decision which almost killed him. After moving past his addiction, Coltrane rejoined Miles Davis in a sextet, which, over two years, released several critically acclaimed records."
+msgstr "然而，Coltrane 仍未完全展露才華，在海軍服役後的大半生中，他都沉迷於酒精及海洛因。由於 Coltrane 違反了 Davis 禁止使用酒精和毒品的規定，五重奏樂團將他踢出。Coltrane 下定決心要戒掉這項惡習，於是他徹底遠離毒品，但這個決定卻令他九死一生。戒掉毒癮後，Coltrane 及 Miles Davis 重新組成六重奏樂團，並在 2 年間發行了多張廣受好評的唱片。"
+
+#: patterns/media-text.php:16
+msgid "When Coltrane was only 12 years old, his father, aunt, and grandparents all died in quick succession, leaving only his mother to take care of him. At 17, Coltrane begin playing the alto saxophone, and, after serving time in the Navy, people begin to take notice of his abilities. Eventually, in 1955, Coltrane joined Miles Davis and three other musicians to form what is known as the “First Great Quintet,” which released four successful albums in the span of around 18 months."
+msgstr "在 Coltrane 年僅 12 歲那年，他的父親、姑姑及祖父母相繼去世，只有母親照顧他。17 歲時，Coltrane 開始吹奏中音薩克斯風，而在海軍服役時期，大家開始注意到他的表演能力。1955 年，Coltrane 及 Miles Davis 與其他三位音樂家組成了稱為 「First Great Quintet 」的樂團，並在 18 個月內成功發行了 4 張專輯。"
+
+#: patterns/media-text.php:12
+msgid "Pivotal Moments"
+msgstr "關鍵時刻"
+
+#: patterns/image-thin-stripes.php:9
+msgid "Waters held three jobs: in <em>As Thousands Cheer</em>, as a singer for Jack Denny &amp; His Orchestra on a national radio program, and in nightclubs. She became the highest-paid performer on Broadway."
+msgstr "Waters 做過三份工作：在舞台劇<strong>《As Thousands Cheer》</strong>中擔任 Jack Denny 的歌手、也擔任過 Jack Denny 的管弦樂隊在國家廣播節目及夜總會中的歌手，Waters 成為百老匯收入最高的表演者。"
+
+#: patterns/image-thick-stripes.php:18
+msgid "Learn More"
+msgstr "進一步了解"
+
+#: patterns/image-thick-stripes.php:13 patterns/quote-with-image.php:13
+msgid "Cab Calloway was another of the original Cotton Club performers."
+msgstr "Cab Calloway 是另一位 Cotton Club 的創始表演者。"
+
+#: patterns/home.php:60 patterns/posts.php:39
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "很抱歉，找不到符合搜尋條件的結果，請以不同的關鍵字重試。"
+
+#: patterns/home.php:38
+msgid "Latest Posts"
+msgstr "最新文章"
+
+#: patterns/home.php:34
+msgid "See Posts"
+msgstr "查看文章"
+
+#: patterns/home.php:14
+msgid "Learn all about jazz!"
+msgstr "全面了解爵士樂！"
+
+#: patterns/hidden-404.php:21
+msgid "Search the site"
+msgstr "搜尋網站"
+
+#: patterns/hidden-404.php:17
+msgid "The page you were looking for could not be found. It might have been removed, renamed, or did not exist in the first place."
+msgstr "找不到符合條件的頁面。頁面可能已遭移除、重新命名或已不是原來的網址。"
+
+#: patterns/footer-large.php:13
+msgid "Jazzy Notes is a volunteer group of passionate jazz listeners and musicians dedicated to learning and teaching improvised music."
+msgstr "Jazzy Notes 是由一群熱心的爵士樂聽眾及音樂家組成的志工團體，致力於學習及教授即興音樂。"
+
+#: patterns/footer-default.php:16 patterns/footer-large.php:27
+msgid "Built with WordPress"
+msgstr "使用 WordPress 建置"
+
+#: patterns/call-to-action.php:24
+msgid "Sign up"
+msgstr "註冊"
+
+#: patterns/call-to-action.php:19
+msgid "Jazz up your inbox with exclusive news, swinging surprises, and the freshest jives for all the coolest cats."
+msgstr "用獨家新聞、持續不斷的驚喜及為所有人準備的最新消息，讓每個人的收件匣都滿載爵士樂的消息。"
+
+#: patterns/call-to-action.php:15
+msgid "Don't Miss a Beat"
+msgstr "不要錯過任何節拍"
+
+#: patterns/blue-image-with-quote.php:21
+msgid "Louis Armstrong"
+msgstr "Louis Armstrong"
+
+#: patterns/blue-image-with-quote.php:20
+msgid "“Every time I close my eyes blowing that trumpet of mine—I look right in the heart of good old New Orleans… It has given me something to live for\""
+msgstr "“每當我閉上雙眼吹著我的小號—我都彷彿看見古老的新紐奧良市中心… 它賦予了我的生命所需\""
+
+#: patterns/black-image-with-text.php:26
+msgid "Waters"
+msgstr "Waters"
+
+#: patterns/black-image-with-text.php:18
+msgid "Ethel"
+msgstr "Ethel"
+
+#: functions.php:69
+msgid "Blue Quote"
+msgstr "Blue Note 引文"
+
+#: functions.php:53
+msgid "Slanted images"
+msgstr "傾斜圖片"
+
+#: functions.php:44
+msgid "Rhomboid"
+msgstr "長斜方形"
+
+#: functions.php:36
+msgid "Thick Stripes"
+msgstr "粗條紋"
+
+#: functions.php:29
+msgid "Thin Stripes"
+msgstr "細條紋"
+
+#: functions.php:21
+msgid "Slant left"
+msgstr "向左傾斜"
+
+#: functions.php:13
+msgid "Slant right"
+msgstr "向右傾斜"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wordpress.org/themes/author/wordpressdotorg/"
+msgstr "https://tw.wordpress.org/themes/author/wordpressdotorg/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "wordpressdotorg"
+msgstr "wordpressdotorg"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://github.com/WordPress/community-themes/tree/trunk/blue-note"
+msgstr "https://github.com/WordPress/community-themes/tree/trunk/blue-note"
