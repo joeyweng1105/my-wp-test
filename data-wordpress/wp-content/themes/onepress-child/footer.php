@@ -59,6 +59,28 @@ if ( ! $hide_footer ) {
             </div>
         </div>
     </footer>
+    <section class="clinic-footer-section" style="background: #f9f9f9; padding: 40px 0;">
+    <div class="container" style="display: flex; flex-wrap: wrap; gap: 30px;">
+        
+        <div class="clinic-info" style="flex: 1; min-width: 300px;">
+            <h3 style="color: #0056b3;">牙醫診所</h3>
+            <p><strong>地址：</strong> 這裡貼上診所完整地址<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.797067948034!2d120.3320792!3d22.7357829!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e0fbc4d9e1657%3A0x8b9bcf4feaa18fc6!2z5ou-5YKi56qX6aO-5qWg5qKT5bqXKOW7uuitsOmgkOe0hCkgLSDnqpfnsL7oqILoo70gfCDmpaDmopPnqpfnsL4gfCDpq5jpm4TnqpfnsL4gfCDou5_ku7bphY3nva4gfCDmnKjlnLDmnb8!5e0!3m2!1szh-TW!2stw!4v1767773209271!5m2!1szh-TW!2stw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+            <p><strong>電話：</strong> 02-1234-5678</p>
+            <p><strong>門診時間：</strong> 09:00 - 21:00 (週日公休)</p>
+            
+        </div>
+
+        <div class="clinic-calendar" style="width: 100%; max-width: 1200px; margin: 30px auto; padding: 0 15px;">
+    <h3 style="text-align: center; color: #0056b3;">醫師排班與公告</h3>
+    <div class="calendar-wrapper">
+       <!-- Google Calendar Appointment Scheduling begin -->
+<iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0hIF8ig74E2UsJa101a4wTfkWJH-gdhAtguhFjzFLad-RKpvumR9fffhwNgEU5kYld1XU1jA8y?gv=true" style="border: 0" width="100%" height="600" frameborder="0"></iframe>
+<!-- end Google Calendar Appointment Scheduling -->
+    </div>
+</div>
+
+    </div>
+</section>
 <?php } ?>
 
 <a href="https://line.me/R/ti/p/@039nbeqb" target="_blank" class="floating-icon-line" id="line-float-icon">
